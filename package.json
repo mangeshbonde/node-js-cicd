@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-app-deploy-gh-actions",
+  "version": "1.0.0",
+  "description": "Node.js Express app deployed via Docker and GitHub Actions",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0"
+  }
+}

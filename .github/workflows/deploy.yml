@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Deploy via SSH
         uses: appleboy/ssh-action@v1.0.3
@@ -20,6 +20,6 @@ jobs:
           username: ec2-user
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd ~/nodejs-app-deploy-gh-actions
+            cd ~/node-js-cicd
             git pull
             docker compose up -d --build
